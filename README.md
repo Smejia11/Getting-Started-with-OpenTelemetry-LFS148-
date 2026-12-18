@@ -1,4 +1,13 @@
-# Chapter 1 — Observability Fundamentals
+# Getting Started with OpenTelemetry — LFS148
+
+Study notes for the Linux Foundation course **LFS148 — Getting Started with OpenTelemetry**.
+
+## Chapters
+
+- [Chapter 1 — Observability Fundamentals](README.md)
+- [Chapter 2 — OpenTelemetry Framework](02-opentelemetry-framework.md)
+
+---
 
 ## 1. Workload and Resource Analysis
 
