@@ -6,6 +6,7 @@ Study notes for the Linux Foundation course **LFS148 — Getting Started with Op
 
 - [Chapter 1 — Observability Fundamentals](README.md)
 - [Chapter 2 — OpenTelemetry Framework](02-opentelemetry-framework.md)
+- [Chapter 3 — Instrumentation](03-instrumentation.md)
 
 ---
 
