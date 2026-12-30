@@ -11,6 +11,7 @@ Study notes for the Linux Foundation course **LFS148 — Getting Started with Op
 - [Chapter 7 — Manual Instrumentation: Traces](07-manual-tracing.md)
 - [Chapter 8 — Manual Instrumentation: Metrics](08-manual-metrics.md)
 - [Chapter 9 — Manual Instrumentation: Logs](09-manual-logs.md)
+- [Chapter 10 — OpenTelemetry Collector](10-collector.md)
 
 ---
 
