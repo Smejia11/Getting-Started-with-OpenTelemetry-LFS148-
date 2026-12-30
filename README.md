@@ -7,6 +7,11 @@ Study notes for the Linux Foundation course **LFS148 — Getting Started with Op
 - [Chapter 1 — Observability Fundamentals](README.md)
 - [Chapter 2 — OpenTelemetry Framework](02-opentelemetry-framework.md)
 - [Chapter 3 — Instrumentation](03-instrumentation.md)
+- [Lab — Automatic Instrumentation](lab-automatic-instrumentation.md)
+- [Chapter 7 — Manual Instrumentation: Traces](07-manual-tracing.md)
+- [Chapter 8 — Manual Instrumentation: Metrics](08-manual-metrics.md)
+- [Chapter 9 — Manual Instrumentation: Logs](09-manual-logs.md)
+- [Chapter 10 — OpenTelemetry Collector](10-collector.md)
 
 ---
 
